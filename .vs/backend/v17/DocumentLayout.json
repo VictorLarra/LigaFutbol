@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SD\\Documents\\UNIVERSIDAD DE CALDAS\\ligadb\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81192397-9E11-48B6-AA50-C42E68F4C9FA}|..\\futbolTest\\futbolTest.csproj|c:\\users\\sd\\documents\\universidad de caldas\\ligadb\\futboltest\\services\\playersservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81192397-9E11-48B6-AA50-C42E68F4C9FA}|..\\futbolTest\\futbolTest.csproj|c:\\users\\sd\\documents\\universidad de caldas\\ligadb\\futboltest\\controllers\\teamcontrollertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81192397-9E11-48B6-AA50-C42E68F4C9FA}|..\\futbolTest\\futbolTest.csproj|c:\\users\\sd\\documents\\universidad de caldas\\ligadb\\futboltest\\controllers\\teamcontrollersptest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81192397-9E11-48B6-AA50-C42E68F4C9FA}|..\\futbolTest\\futbolTest.csproj|c:\\users\\sd\\documents\\universidad de caldas\\ligadb\\futboltest\\futboltest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayersServiceTest.cs",
+              "DocumentMoniker": "C:\\Users\\SD\\Documents\\UNIVERSIDAD DE CALDAS\\ligadb\\futbolTest\\Services\\PlayersServiceTest.cs",
+              "RelativeDocumentMoniker": "..\\futbolTest\\Services\\PlayersServiceTest.cs",
+              "ToolTip": "C:\\Users\\SD\\Documents\\UNIVERSIDAD DE CALDAS\\ligadb\\futbolTest\\Services\\PlayersServiceTest.cs",
+              "RelativeToolTip": "..\\futbolTest\\Services\\PlayersServiceTest.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAcwDEAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T22:30:27.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TeamControllerSPTest.cs",
+              "DocumentMoniker": "C:\\Users\\SD\\Documents\\UNIVERSIDAD DE CALDAS\\ligadb\\futbolTest\\Controllers\\TeamControllerSPTest.cs",
+              "RelativeDocumentMoniker": "..\\futbolTest\\Controllers\\TeamControllerSPTest.cs",
+              "ToolTip": "C:\\Users\\SD\\Documents\\UNIVERSIDAD DE CALDAS\\ligadb\\futbolTest\\Controllers\\TeamControllerSPTest.cs",
+              "RelativeToolTip": "..\\futbolTest\\Controllers\\TeamControllerSPTest.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T22:29:47.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TeamControllerTest.cs",
+              "DocumentMoniker": "C:\\Users\\SD\\Documents\\UNIVERSIDAD DE CALDAS\\ligadb\\futbolTest\\Controllers\\TeamControllerTest.cs",
+              "RelativeDocumentMoniker": "..\\futbolTest\\Controllers\\TeamControllerTest.cs",
+              "ToolTip": "C:\\Users\\SD\\Documents\\UNIVERSIDAD DE CALDAS\\ligadb\\futbolTest\\Controllers\\TeamControllerTest.cs",
+              "RelativeToolTip": "..\\futbolTest\\Controllers\\TeamControllerTest.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwB0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T22:28:53.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "futbolTest.csproj",
+              "DocumentMoniker": "C:\\Users\\SD\\Documents\\UNIVERSIDAD DE CALDAS\\ligadb\\futbolTest\\futbolTest.csproj",
+              "RelativeDocumentMoniker": "..\\futbolTest\\futbolTest.csproj",
+              "ToolTip": "C:\\Users\\SD\\Documents\\UNIVERSIDAD DE CALDAS\\ligadb\\futbolTest\\futbolTest.csproj",
+              "RelativeToolTip": "..\\futbolTest\\futbolTest.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-15T22:21:42.43Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
