@@ -15,7 +15,7 @@ public class AppDbContext : DbContext
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         // ---------------------
-        // 🔥 PLAYER
+        //  PLAYER
         // ---------------------
         modelBuilder.Entity<player>(entity =>
         {
@@ -29,15 +29,15 @@ public class AppDbContext : DbContext
             entity.Property(e => e.edad).HasColumnName("edad");
             entity.Property(e => e.id_equipo).HasColumnName("id_equipo");
 
-            // ❗ ELIMINAR TODA RELACIÓN
+            //  ELIMINAR TODA RELACIÓN
             entity.Ignore(e => e.Equipo);
 
-            // ❗ MUY IMPORTANTE: esto previene propiedades sombra
+            //  esto previene propiedades sombra
             entity.Metadata.SetIsTableExcludedFromMigrations(true);
         });
 
         // ---------------------
-        // 🔥 TEAM
+        //  TEAM
         // ---------------------
         modelBuilder.Entity<team>(entity =>
         {

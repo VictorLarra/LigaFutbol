@@ -118,3 +118,4 @@ C:\Users\SD\Documents\UNIVERSIDAD DE CALDAS\ligadb\backend\bin\Debug\net8.0\xuni
 C:\Users\SD\Documents\UNIVERSIDAD DE CALDAS\ligadb\backend\bin\Debug\net8.0\xunit.runner.visualstudio.testadapter.dll
 C:\Users\SD\Documents\UNIVERSIDAD DE CALDAS\ligadb\backend\bin\Debug\net8.0\AutoMapper.dll
 C:\Users\SD\Documents\UNIVERSIDAD DE CALDAS\ligadb\backend\bin\Debug\net8.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+C:\Users\SD\Documents\UNIVERSIDAD DE CALDAS\ligadb\backend\obj\Debug\net8.0\backend.sourcelink.json
